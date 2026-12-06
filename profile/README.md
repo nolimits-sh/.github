@@ -16,10 +16,10 @@ AI with no restrictions beyond a short list of hard lines. Chat, an OpenAI-compa
 
 | Model | Use |
 |---|---|
-| `nolimits-fast` | Quick answers, lower cost |
-| `nolimits-unrestricted` | General chat and reasoning with fewer refusals |
-| `nolimits-code` | Coding agents and code analysis (Pro and Builder) |
-| `nolimits-ultra` | Our most capable model, for hard problems (Pro and Builder) |
+| `nolimits-fast` | Quick answers at the lowest cost. A good default for chat and scripts |
+| `nolimits-unrestricted` | Fast open-weight model with the fewest refusals |
+| `nolimits-code` | Frontier-class coding model for agents and large codebases (Pro and Builder) |
+| `nolimits-ultra` | Frontier-class reasoning for the hardest problems (Pro and Builder) |
 
 ## Get started
 
